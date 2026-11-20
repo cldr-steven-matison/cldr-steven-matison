@@ -17,6 +17,30 @@ You can click the Preview link to take a look at your changes.
 <!-- BLOG-POST-LIST:START --><table>
 <tr>
 <td width="200" valign="top">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Data-Platform-7.3.3/"><img src="https://cldr-steven-matison.github.io/assets/images/Cloudera-Data-Platform.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
+</td>
+<td align="left" valign="top" style="padding-left:10px;">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Data-Platform-7.3.3/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Data Platform 7.3.3</a>
+<br/>
+<p style="color:#8b949e; font-size:14px;">Cloudera is thrilled to announce the General Availability of Cloudera Runtime 7.3.3 and Cloudera Manager 7.13.3, marking a significant milestone in our vision of AI Anywhere, Cloud Anywhere, and Data Anywhere. This release introduces a transition to Semantic Versioning &lpar;SemVer&rpar; and carries forward full Long-Term Support &lpar;LTS&rpar; coverage through 2032, ensuring enterprise stability and accelerated access to new innovations.
+</p>
+</td>
+</tr>
+</table><table>
+<tr>
+<td width="200" valign="top">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Data-Flow-3.2.1-for-Cloudera-on-Cloud/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
+</td>
+<td align="left" valign="top" style="padding-left:10px;">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Data-Flow-3.2.1-for-Cloudera-on-Cloud/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Data Flow 3.2.1 for Cloudera on Cloud</a>
+<br/>
+<p style="color:#8b949e; font-size:14px;">The Data In Motion Team is pleased to announce the release of Cloudera Data Flow 3.2.1 for Cloudera on Cloud. This release provides customers with a seamless way to change instance types for their Cloudera Data Flow environments and adds support for Apache NiFi 2.11, delivering critical enhancements to ensure workload stability.
+</p>
+</td>
+</tr>
+</table><table>
+<tr>
+<td width="200" valign="top">
 <a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-2.1.7-Service-Pack-5/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
 </td>
 <td align="left" valign="top" style="padding-left:10px;">
@@ -47,30 +71,6 @@ You can click the Preview link to take a look at your changes.
 <a href="https://cldr-steven-matison.github.io/blog/How-To-Local-NiFi-Development-and-Cloudera-DataFlow-Deployment/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">How To: Local NiFi Development and Cloudera DataFlow Deployment</a>
 <br/>
 <p style="color:#8b949e; font-size:14px;">Build a NiFi 2.x flow on a Kubernetes NiFi you control, then deploy the same flow to Cloudera DataFlow by swapping a Parameter Context and uploading the JDBC drivers as assets.</p>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="200" valign="top">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-4.13.0.0/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
-</td>
-<td align="left" valign="top" style="padding-left:10px;">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-4.13.0.0/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Flow Management 4.13.0.0</a>
-<br/>
-<p style="color:#8b949e; font-size:14px;">The Data in Motion Team is pleased to announce the General Availability &lpar;GA&rpar; release of Cloudera Flow Management 4.13.0.0, which supports Apache NiFi 2.11 with Cloudera Manager on Cloudera on-premises and Cloudera on cloud &lpar;Data Hub&rpar; 7.3.2. This release includes critical enhancements and fixes from Cloudera Flow Management 4.12.0.0.
-</p>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="200" valign="top">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-Operator-for-Kubernetes-3.4/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
-</td>
-<td align="left" valign="top" style="padding-left:10px;">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-Operator-for-Kubernetes-3.4/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Flow Management Operator for Kubernetes 3.4</a>
-<br/>
-<p style="color:#8b949e; font-size:14px;">The Data In Motion Team is pleased to announce the release of Cloudera Flow Management Operator for Kubernetes version 3.4. This release focuses on maturing our custom resources, adding support for NiFi 2.11, and expanding security and operational controls through install-time namespace and role-based access control configurations.
-</p>
 </td>
 </tr>
 </table><!-- BLOG-POST-LIST:END -->
