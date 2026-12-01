@@ -17,6 +17,39 @@ You can click the Preview link to take a look at your changes.
 <!-- BLOG-POST-LIST:START --><table>
 <tr>
 <td width="200" valign="top">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Anywhere-Cloud-General-Availability/"><img src="https://cldr-steven-matison.github.io/assets/images/Cloudera-Data-Platform.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
+</td>
+<td align="left" valign="top" style="padding-left:10px;">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Anywhere-Cloud-General-Availability/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Anywhere Cloud™ General Availability</a>
+<br/>
+<p style="color:#8b949e; font-size:14px;">Cloudera Data Services 2.0 on Anywhere Cloud 2.0 is now Generally Available, delivering a cloud-native architecture that runs anywhere with a unified experience across all data services. This release introduces Maui, a new natural language interface that fundamentally changes how practitioners interact with data through agentic AI. The platform eliminates the need for Cloudera Manager or Base clusters, allowing for modular deployment across public clouds and private data centers.</p>
+</td>
+</tr>
+</table><table>
+<tr>
+<td width="200" valign="top">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-Migration-Tool-7.1.0/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
+</td>
+<td align="left" valign="top" style="padding-left:10px;">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-Migration-Tool-7.1.0/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Flow Management Migration Tool 7.1.0</a>
+<br/>
+<p style="color:#8b949e; font-size:14px;">The Data in Motion Team announces the General Availability of Cloudera Flow Management Flow Migration Tool 7.1.0. This release supports migrating versioned flows from Cloudera Flow Management 2.1.7 Service Packs 4 and 5 to Cloudera Flow Management 4.13.0 on Cloudera on premises. It enables automated migration of NiFi 1 flows to NiFi 2 flows to save time and effort.</p>
+</td>
+</tr>
+</table><table>
+<tr>
+<td width="200" valign="top">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-AI-November-Release/"><img src="https://cldr-steven-matison.github.io/assets/images/cloudera_ai_inference.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
+</td>
+<td align="left" valign="top" style="padding-left:10px;">
+<a href="https://cldr-steven-matison.github.io/release/Cloudera-AI-November-Release/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera AI November Release</a>
+<br/>
+<p style="color:#8b949e; font-size:14px;">The Cloudera AI November release delivers major upgrades across Workbench, Registry, and Inference services, focusing on enhanced operational visibility and tighter security governance. Key features include real-time replica monitoring for Inference, certified model hub filtering, and automated TLS lifecycle management for Workbench. This update also adds support for Kubernetes 1.35 on EKS and AKS, alongside region-aware Azure infrastructure provisioning.</p>
+</td>
+</tr>
+</table><table>
+<tr>
+<td width="200" valign="top">
 <a href="https://cldr-steven-matison.github.io/release/Cloudera-Data-Platform-7.3.3/"><img src="https://cldr-steven-matison.github.io/assets/images/Cloudera-Data-Platform.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
 </td>
 <td align="left" valign="top" style="padding-left:10px;">
@@ -36,41 +69,6 @@ You can click the Preview link to take a look at your changes.
 <br/>
 <p style="color:#8b949e; font-size:14px;">The Data In Motion Team is pleased to announce the release of Cloudera Data Flow 3.2.1 for Cloudera on Cloud. This release provides customers with a seamless way to change instance types for their Cloudera Data Flow environments and adds support for Apache NiFi 2.11, delivering critical enhancements to ensure workload stability.
 </p>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="200" valign="top">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-2.1.7-Service-Pack-5/"><img src="https://cldr-steven-matison.github.io/assets/images/nifi-logo.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
-</td>
-<td align="left" valign="top" style="padding-left:10px;">
-<a href="https://cldr-steven-matison.github.io/release/Cloudera-Flow-Management-2.1.7-Service-Pack-5/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Flow Management 2.1.7 Service Pack 5</a>
-<br/>
-<p style="color:#8b949e; font-size:14px;">The Data in Motion team is pleased to announce the release of Cloudera Flow Management 2.1.7 Service Pack 5, based on Apache NiFi 1.28.1 and supporting Cloudera on-premises 7.3.2. This service pack improves stability and security by addressing bugs and upgrading dependencies, while also providing the NiFi 2 Pre-upgrade check to prepare for future migrations.
-</p>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="200" valign="top">
-<a href="https://cldr-steven-matison.github.io/release/cloudera-edge-management-c-agent-2.26.09/"><img src="https://cldr-steven-matison.github.io/assets/images/cloudera_ai_inference.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
-</td>
-<td align="left" valign="top" style="padding-left:10px;">
-<a href="https://cldr-steven-matison.github.io/release/cloudera-edge-management-c-agent-2.26.09/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">Cloudera Edge Management C++ Agent 2.26.09</a>
-<br/>
-<p style="color:#8b949e; font-size:14px;">The Data in Motion Team is pleased to announce the General Availability &lpar;GA&rpar; release of Cloudera Edge Management C++ Agent 2.26.09. This release offers new features and improvements as well as upgraded dependencies, which extend local AI inference capabilities at the edge.
-</p>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="200" valign="top">
-<a href="https://cldr-steven-matison.github.io/blog/How-To-Local-NiFi-Development-and-Cloudera-DataFlow-Deployment/"><img src="https://cldr-steven-matison.github.io/assets/images/local-nifi-to-dataflow.png" width="200" style="border-radius:6px; border:1px solid #30363d;"></a>
-</td>
-<td align="left" valign="top" style="padding-left:10px;">
-<a href="https://cldr-steven-matison.github.io/blog/How-To-Local-NiFi-Development-and-Cloudera-DataFlow-Deployment/" style="text-decoration:none; color:#58a6ff; font-family:sans-serif; font-size:16px; font-weight:600;">How To: Local NiFi Development and Cloudera DataFlow Deployment</a>
-<br/>
-<p style="color:#8b949e; font-size:14px;">Build a NiFi 2.x flow on a Kubernetes NiFi you control, then deploy the same flow to Cloudera DataFlow by swapping a Parameter Context and uploading the JDBC drivers as assets.</p>
 </td>
 </tr>
 </table><!-- BLOG-POST-LIST:END -->
